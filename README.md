@@ -1,8 +1,8 @@
-# Olá! 👋 Eu sou o Thiago Trindade
+# Olá! 👋 Me chamo Thiago Trindade
 
-**Estudante de Engenharia de Produção & Desenvolvimento de Software | Auxiliar de Logística (Conferente)**
+**Estudante de Engenharia de Produção | Desenvolvimento de Software | Atualmente sou lider de equipe logistica**
 
-Bem-vindo ao meu GitHub! Minha jornada profissional é construída na intersecção entre a **prática da operação logística**, a **visão estratégica da Engenharia de Produção** e o **poder de inovação da Tecnologia**. Meu grande objetivo é utilizar análise de dados e automação para otimizar processos, reduzir custos e criar soluções eficientes para problemas reais.
+Bem-vindo ao meu GitHub! Minha jornada profissional é construída na intersecção entre a prática da operação logística, a visão estratégica da Engenharia de Produção e o poder de inovação da Tecnologia. Meu grande objetivo é utilizar análise de dados e automação para otimizar processos, reduzir custos e criar soluções eficientes para problemas reais.
 
 🔗 **Confira meu Portfólio Completo:** [PORTILOFIO - SISTEMA PCP](https://meu-portifolio-nine-neon.vercel.app)
 ---
@@ -37,13 +37,17 @@ Bem-vindo ao meu GitHub! Minha jornada profissional é construída na intersecç
 
 ### 📊 Estatísticas do GitHub
 
-<div align="center">
-  <img src="https://ghstats.dev/api/card?username=thiagotrindade29&theme=ayu" alt="GitHub Stats Card" />
-</div>
+<!-- <div display: flex; gap: 16px;"> -->
+
+<span>[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=thiagotrindade29&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=thiagotrindade29&show_icons=true&include_all_commits=true&theme=dark_github)</span>
+
+<span aling="center" >[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=thiagotrindade29&hide_progress=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=thiagotrindade29&hide_progress=true&langs_count=4&theme=dark_github)</span>
+  
+<!-- </div> -->
 
 ---
 
-### 📫 Como falar comigo
+### 📫 Entre em contato
 
 Sinta-se à vontade para entrar em contato para discutirmos tecnologia, engenharia, oportunidades de trabalho ou colaborações!
 
