@@ -46,9 +46,9 @@ Bem-vindo ao meu GitHub! Minha jornada profissional é construída na intersecç
 <!-- </div> -->
 
 <section>
-   <p><img align="left" width="450" src="https://github-stats-extended.vercel.app/api?username=thiagotrindade29&show_icons=true&include_all_commits=true&theme=dark_github" alt="Descrição"></p> 
+   <p><img align="left" width="400" src="https://github-stats-extended.vercel.app/api?username=thiagotrindade29&show_icons=true&include_all_commits=true&theme=dark_github" alt="Descrição"></p> 
 
-<p><img align="right" width="450" src="https://github-stats-extended.vercel.app/api/top-langs?username=thiagotrindade29&hide_progress=true&langs_count=4&theme=dark_github" alt="Descrição"></p>
+<p><img align="right" width="400" src="https://github-stats-extended.vercel.app/api/top-langs?username=thiagotrindade29&hide_progress=true&langs_count=4&theme=dark_github" alt="Descrição"></p>
 </section>
 
 <!-- <table>
